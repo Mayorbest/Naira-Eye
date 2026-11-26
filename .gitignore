@@ -1,0 +1,11 @@
+node_modules/
+app/android/
+app/ios/
+app/.expo/
+ml/.venv/
+ml/out/
+ml/data/raw/
+ml/data/splits.csv
+__pycache__/
+*.apk
+*.aab

@@ -1,0 +1,4 @@
+# Python 3.11-3.13. On Windows/macOS/Linux:  python -m venv .venv  then  pip install -r requirements.txt
+tensorflow==2.21.0
+pillow>=10
+numpy>=1.26

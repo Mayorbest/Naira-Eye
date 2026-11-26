@@ -1,0 +1,11 @@
+[33mcommit 67a321a091102339f013104fd53737558b41119d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Mayowa Ayeni <https://github.com/Mayorbest/Naira-Eye>
+Commit: Mayowa Ayeni <https://github.com/Mayorbest/Naira-Eye>
+
+    edited the author's permit
+
+[33mcommit b9a32f129c1d66303c124503672a12cd0e112970[m
+Author: Mayowa Ayeni <https://github.com/Mayorbest/Naira-Eye>
+Commit: Mayowa Ayeni <https://github.com/Mayorbest/Naira-Eye>
+
+    Initial commit: Kudi Eye offline naira note reader (TypeScript app + Python model pipeline)
